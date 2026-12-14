@@ -254,7 +254,7 @@ Every workbook puts your guidelines, pricing rules, and risk checks on one clean
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Free / $0+)* — At what maximum land price does a residential subdivision or townhouse build become a bankable investment?
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate rentals, fix-and-flips, BRRRR, Airbnbs, and ground-up builds with a 60-month cash-shortfall radar.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does a 5+ unit apartment acquisition still build equity after unit-by-unit rent roll rollovers and LTV/DSCR/Debt Yield loan caps?
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and clients are actually profitable after real site costs?
+- **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Which contractor projects and clients are actually profitable after real site costs?
 - **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Will a UK residential build hit target margin once trade rates, waste factors, and site logistics shift?
 
 ### Private Lending, Cash Flow & Budgeting
