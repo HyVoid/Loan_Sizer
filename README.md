@@ -255,7 +255,7 @@ Every workbook puts your guidelines, pricing rules, and risk checks on one clean
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate rentals, fix-and-flips, BRRRR, Airbnbs, and ground-up builds with a 60-month cash-shortfall radar.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does a 5+ unit apartment acquisition still build equity after unit-by-unit rent roll rollovers and LTV/DSCR/Debt Yield loan caps?
 - **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and clients are actually profitable after real site costs?
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will a UK residential build hit target margin once trade rates, waste factors, and site logistics shift?
+- **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Will a UK residential build hit target margin once trade rates, waste factors, and site logistics shift?
 
 ### Private Lending, Cash Flow & Budgeting
 - **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is truly owed today after years of informal transfers and accrued interest?
