@@ -17,82 +17,76 @@
 ![Macros](https://img.shields.io/badge/Macros-None-brightgreen.svg)
 ![Editions](https://img.shields.io/badge/Excel%20Editions-Free%20Core%20%7C%20Pro-0f766e.svg)
 
-> **Stop quoting residential transitional loans that fail underwriting, and stop being surprised by Cash-to-Close.**
->
-> **RTL Loan Sizer & Pricer** is an Excel **residential transitional loan (RTL) calculator** for **fix-and-flip, bridge, light/heavy rehab and ground-up construction loans**. Enter the property values, rehab budget and borrower profile, and the workbook tests the leverage caps (**LTV, LTC, LTARV**, plus **LTP** in the Pro Edition), checks the quoted rate against your **buy rate and minimum spread**, works out **net funding, cash-to-close and the liquidity gap**, and prints a one-page indicative term sheet.
+**RTL Loan Sizer & Pricer** is a macro-free Excel **residential transitional loan (RTL) calculator** for **fix-and-flip, bridge, light/heavy rehab, and ground-up construction loans**. Built for hard money and private lenders, loan originators, processors, underwriters, and active house flippers, it turns property values, rehab budgets, and borrower profiles into structured leverage checks (**LTV, LTC, LTARV**, plus **LTP** in the Pro Edition), **buy-rate and minimum-spread verification**, **net funding, cash-to-close, and liquidity-gap calculations**, and a print-ready **one-page indicative term sheet**—without a loan origination system subscription.
 
-It is built for hard money and private lenders, loan originators, processors, underwriters and active house flippers who want consistent deal sizing in a familiar spreadsheet instead of a loan origination system subscription.
+**Try the workflow:** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/) — Explore a representative RTL sizing check in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full analysis capabilities, custom grids, printable term sheet, or edition-specific underwriting rules of the Excel workbooks.
 
-**Try the workflow:** [Open the Browser Trial Experience](https://hyvoid.github.io/RTL_Loan_Sizer_Pricer/) — Explore a representative sizing check in your browser. It demonstrates the problem-solving process; it does not include the full analysis capabilities of the Excel workbooks.
-
-**Use the Excel workbench:** [Compare the editions below](#browser-trial-vs-free-core-vs-pro-edition-at-a-glance) — Take the **Free Core** workbook straight from this repository, or get the **Pro Edition** (one-time purchase, 30-day money-back guarantee).
+**Use the Excel workbench:** [Compare Free Core and Pro Edition below](#browser-trial-vs-free-core-vs-pro-edition-at-a-glance) — Download the **Free Core** workbook directly from this repository, or choose the **Pro Edition** (one-time purchase, 30-day money-back guarantee) for full underwriting-style eligibility screening and controlled originator distribution.
 
 ---
 
 ## Browser Trial vs. Free Core vs. Pro Edition at a Glance
 
-Both Excel editions follow the same workflow: **deal inputs → program rules → leverage and eligibility tests → buy-rate and margin check → settlement and cash-to-close → one-page quote**. **Free Core** is one compact five-sheet workbook that covers that whole workflow with a leverage-based verdict. The **Pro Edition** is a rebuilt, extended engine rather than the Free workbook plus helper tabs: it keeps the same workflow and adds a six-rule eligibility verdict, maximum-loan sizing, configurable fees and interest rules, an internal profit page, a separate pre-built Originator Version, and a sample scenario pack. The two Excel files are independent; Pro does not need the Free file.
+Both Excel editions follow the same core workflow: **deal inputs -> program rules -> leverage and eligibility tests -> buy-rate and margin check -> settlement and cash-to-close -> one-page quote**. **Free Core** is a compact five-sheet workbook covering that workflow with a leverage-based verdict. The **Pro Edition** is a rebuilt, extended engine rather than the Free workbook plus helper tabs: it keeps the same workflow while adding a six-rule eligibility verdict, maximum-loan sizing, configurable fee and interest schedules, an internal profit and approval page, a separate pre-built Originator Version, and a Sample Scenario Pack. The two Excel editions are independent; Pro does not require the Free file. The **Browser Trial** is a separate, limited walkthrough—not a third Excel edition.
 
-| Capability / Component | Browser Trial | Free Core (`.xlsx`) | Pro Edition (`.xlsx`) |
+| Capability / Component | Browser Trial *(Experience Only)* | Free Core (`.xlsx`) | Pro Edition (`.xlsx`) |
 |---|:---:|:---:|:---:|
-| **Best For** | Exploring a representative sizing check | Sizing, pricing and quoting your own deals with a leverage-based verdict | Full underwriting-style verdict, internal margin control and controlled quote distribution |
-| **Privacy / Offline Use** | Runs in the browser session | Runs locally in Excel; no cloud service | Runs locally in Excel; no cloud service |
-| **Save & Reuse Work** | Session only | Save a named copy per deal | Save a named copy per deal; parameters kept in tables |
-| **Program Rules** | Preset demo rules | Editable caps for Bridge, Fix-and-Flip, Light Rehab, Heavy Rehab, Construction | Editable rules table per product (caps, applicability, limits, buffers) |
-| **Leverage Tests** | Basic view | LTV, LTC, LTARV tested against caps; LTP shown for reference (no cap) | LTP, LTV, LTC, LTARV tested; applicability follows loan type and purchase vs. refinance |
-| **Exception Handling** | — | One adjustable exception buffer (default 5 pts above cap) | Separate buffers for leverage, FICO, loan amount, experience and liquidity |
-| **Overall Verdict** | Representative result | `PASS` / `EXCEPTION NEEDED` / `FAIL` / `INCOMPLETE INPUTS` from the leverage tests only | Six rules (loan amount, leverage, FICO, experience, liquidity, margin) with written trigger reasons, plus `INPUT INCOMPLETE` |
-| **Maximum Loan Sizing** | — | — (tests the amount you enter) | Maximum eligible loan with the binding constraint (LTP, LTV, LTC, LTARV or policy cap) |
-| **Pricing & Margin** | Preset demo grid | FICO × LTV buy-rate grid, note rate entered by you, minimum spread check (`Valid` / `Below Margin`) | Tiered pricing grid with rate adjustments (experience, loan size, purpose, foreign national, market tier, property type); computed note rate; spread floor, absolute floor and exception path |
-| **Settlement & Cash-to-Close** | Quick preview | Servicing reserve, prepaid short interest (days entered by you), net funding, cash-to-close, liquidity shortfall | Configurable fee schedule, calendar-based short interest, refinance payoff basis, earnest money, cross-check, liquidity requirement (cash-to-close + interest reserve + rehab contingency) |
-| **Input Control** | — | Dropdowns and range checks on five fields; Rehab/ARV grey out for Bridge | Required fields adapt to loan type and purpose; `MISSING` / `INVALID` detection; completeness banner |
-| **Client Quote** | Screen view | One-page term sheet (no buy rate, spread or profit shown) | One-page term sheet with status band; same confidentiality rule |
-| **Internal Profit & Approval Page** | — | One estimated lender profit line on the engine sheet | Dedicated internal page: pricing breakdown, spread status, fee income, target-profit flag, exception table, approval block |
-| **Originator Distribution** | — | Manual hiding and protection steps (documented in the workbook) | Separate pre-built Originator Version with a static rate card, no buy-rate grid, no spread, no profit |
-| **Bundled Sample Data** | One online sample | One sample deal | Sample Scenario Pack: 32 deal scenarios for the Internal Master, 31 for the Originator Version, plus a coverage matrix |
-| **Documentation Inside the File** | — | `01_ReadMe` sheet | `99_Setup_Operations` sheet: SOP, data dictionary, QA matrix, version log |
-| **Excel Version** | Any modern browser | Classic functions only (`INDEX`, `MATCH`, `IFERROR`) | Excel 2021 or Microsoft 365 (uses `XLOOKUP`, `IFS`, `TEXTJOIN`) |
-| **License / Access Terms** | Free | Free to use; see [License](#license) | One-time purchase; separate purchase terms; 30-day money-back guarantee |
+| **Best For** | Exploring a representative sizing check before opening Excel | Sizing, pricing, and quoting deals with a leverage-based verdict | Full underwriting-style verdict, internal margin control, and controlled quote distribution |
+| **Privacy & Offline Use** | Runs in browser session *(demo inputs only)* | Runs locally offline in Excel; zero macros or cloud dependencies | Runs locally offline in Excel; zero macros or cloud dependencies |
+| **Save & Reuse Work** | Session only; no saved deal files | Save a named local copy per deal | Save a named local copy per deal; parameters managed in structured tables |
+| **Program Rules & Leverage Tests** | Preset demo rules; basic leverage view | Editable caps for Bridge, Fix-and-Flip, Light/Heavy Rehab, and Construction; tests LTV, LTC, LTARV (LTP shown for reference) | Editable rules table per product; tests LTP, LTV, LTC, and LTARV with applicability driven by loan type and purchase vs. refinance |
+| **Overall Verdict & Exception Handling** | Representative result | Leverage-only verdict (`PASS` / `EXCEPTION NEEDED` / `FAIL` / `INCOMPLETE INPUTS`) with one adjustable exception buffer (default 5 pts) | Six-rule verdict (loan amount, leverage, FICO, experience, liquidity, margin) with written trigger reasons, separate buffers, plus `INPUT INCOMPLETE` |
+| **Maximum Loan Sizing** | — | — *(tests your entered loan amount)* | Calculates maximum eligible loan and names the binding constraint (LTP, LTV, LTC, LTARV, or policy cap) |
+| **Pricing Grid & Margin Control** | Preset demo grid | FICO-by-LTV buy-rate grid, user-entered note rate, minimum spread check (`Valid` / `Below Margin`) | Tiered pricing grid with rate adjustments (experience, loan size, purpose, foreign national, market tier, property type); computed note rate; spread floor, absolute floor, and exception path |
+| **Settlement, Cash-to-Close & Liquidity** | Quick preview | Servicing reserve, user-entered prepaid short interest days, net funding, cash-to-close, liquidity shortfall vs. cash-to-close | Configurable fee schedule, calendar-based short interest, refinance payoff basis, earnest money, cross-check, liquidity requirement (cash-to-close + interest reserve + rehab contingency) |
+| **Input Validation & Control** | Guided browser inputs | Dropdowns and range checks on five fields; Rehab/ARV grey out for Bridge | Dynamic required fields by loan type and purpose; `MISSING` / `INVALID` detection; completeness banner |
+| **Client Quote & Internal Profit** | Screen preview only | One-page PDF-ready term sheet (no buy rate, spread, or profit shown); one estimated profit line on engine sheet | One-page term sheet with status band plus dedicated internal profit and approval page (pricing breakdown, spread status, fee income, target-profit flag, exception table) |
+| **Originator Distribution** | — | Documented manual hiding and sheet-protection steps inside workbook | Separate pre-built **Originator Version** with a static rate card and no buy-rate grid, spreads, or profit |
+| **Bundled Sample Data & In-File Docs** | One online sample | One sample deal + `01_ReadMe` sheet | **Sample Scenario Pack** (32 Internal Master deals, 31 Originator deals, coverage matrix) + `99_Setup_Operations` (SOP, data dictionary, QA matrix, version log) |
+| **Excel Compatibility** | Any modern browser | Classic functions only (`INDEX`, `MATCH`, `IFERROR`) | Excel 2021 or Microsoft 365 (`XLOOKUP`, `IFS`, `TEXTJOIN`) |
+| **License / Commercial Terms** | Free browser walkthrough | Free to use under [Apache License 2.0](#license) | One-time purchase; separate commercial terms; 30-day money-back guarantee |
 
-### Access Options & Terms
+### Available Excel Editions & Access Options
 
-| Option | What you get | Where to get it | Terms |
+| Excel Edition | Deliverables Included | Where to Get It | Commercial Terms |
 |---|---|---|---|
-| **Browser Trial Experience** | Interactive walkthrough of a representative sizing check | [hyvoid.github.io/RTL_Loan_Sizer_Pricer](https://hyvoid.github.io/RTL_Loan_Sizer_Pricer/) | Free. Not an Excel edition and not a replacement for the workbooks |
-| **Free Core Edition** | `RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx` | [Download from this repository](free/RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx) (use the download button on the file page) | Free |
-| **Pro Edition** | Internal Master workbook, Originator Version workbook, Sample Scenario Pack | [Theseus Workshop product page](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-transitional-loan) | One-time purchase, no subscription. **30-day money-back guarantee** |
+| **Free Core Edition** | `RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx` | [Download from this repository](free/RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx) *(use the download button on the file page)* | Free (Apache License 2.0) |
+| **Pro Edition** | Internal Master workbook, Originator Version workbook, Sample Scenario Pack | [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-transitional-loan) | One-time purchase, no subscription; **30-day money-back guarantee** |
 
-All parameter values shipped in either edition (leverage caps, buy-rate grids, spreads, fees) are **illustrative seed values**. Replace them with your own lending rules before relying on any result.
+> **Want to preview the logic first?** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/) — Free interactive walkthrough of a representative sizing check. *(Delivery/preview channel only—not an Excel edition and not a replacement for the Excel workbooks.)*
+>
+> **Seed Parameters Notice:** All parameter values shipped in either edition (leverage caps, buy-rate grids, spreads, fees) are **illustrative seed values**. Replace them with your own lending guidelines before relying on any output.
 
 ---
 
 ## What It Helps You Track
 
-| User question / problem | What the tool handles | Result or decision supported |
+| User Question / Operational Problem | What the Tool Handles | Result or Decision Supported |
 |---|---|---|
-| Does this deal stay inside the program's leverage caps? | Loan-to-value, loan-to-cost and loan-to-ARV against caps by loan type; Pro also tests loan-to-purchase and follows purchase vs. refinance | Pass / exception / fail per metric and for the file |
-| What is the largest loan this deal supports, and which limit binds? *(Pro)* | Caps from all applicable tests plus the policy maximum loan amount | Maximum eligible loan and the binding constraint |
-| Does the quoted rate still clear our minimum margin? | Buy-rate lookup by FICO tier and leverage tier, spread versus the floor | `Valid` / `Below Margin` (Free); compliant / below floor with an exception path (Pro) |
-| How much cash does the borrower really need at closing? | Servicing reserve, prepaid short interest, net funding; Pro adds the full fee schedule, refinance payoff and earnest money | Net funding and true cash-to-close |
-| Can the borrower cover the cash and the reserves? | Free: cash-to-close versus verified liquid assets. Pro: cash-to-close + interest reserve + rehab contingency | Liquidity shortfall (Free) or liquidity rule result (Pro) |
-| Is the file acceptable beyond leverage? *(Pro)* | Loan amount range, FICO, experience, liquidity and margin rules with written reasons | One status with every trigger listed |
-| What does the lender earn on this loan? | Free: spread × loan × term estimate. Pro: spread income, retained fees, target-profit check | Internal profitability view (never on the client quote) |
-| How do originators quote without seeing our pricing? | Free: documented manual hiding steps. Pro: separate Originator Version with a static rate card | Consistent quotes without exposing the buy-rate grid |
-| What do I send the borrower? | One-page indicative term sheet | PDF-ready quote |
+| **Does this deal stay inside program leverage caps?** | Tests LTV, LTC, and LTARV against caps by loan type; **Pro Edition** also tests LTP and adapts applicability to purchase vs. refinance. | Clear `Pass` / `Exception` / `Fail` flag per metric and for the deal file. |
+| **What is the largest loan this deal supports, and which limit binds?** *(Pro Edition)* | Compares maximum loan caps across every applicable leverage test plus the policy loan-amount cap. | Maximum eligible loan amount and the exact binding constraint. |
+| **Does the quoted rate still clear our minimum margin?** | Looks up the buy rate by FICO tier and leverage tier, then tests spread against your floor. | `Valid` / `Below Margin` flag (**Free Core**); compliant or below-floor verdict with an exception path (**Pro Edition**). |
+| **How much cash does the borrower really need at closing?** | Deducts servicing reserve and prepaid short interest from gross loan; **Pro Edition** adds the full configurable fee schedule, refinance payoff basis, and earnest money. | Net funding and true cash-to-close before closing docs are ordered. |
+| **Can the borrower cover closing cash and required reserves?** | **Free Core:** compares cash-to-close against verified liquid assets. **Pro Edition:** tests cash-to-close plus interest reserve and rehab contingency. | Exact liquidity shortfall (**Free Core**) or formal liquidity rule pass/exception/fail (**Pro Edition**). |
+| **Is the file acceptable beyond leverage?** *(Pro Edition)* | Evaluates loan amount range, FICO, borrower experience, liquidity, and margin alongside leverage. | Single six-rule verdict with every written trigger reason listed. |
+| **What does the lender earn on this loan?** | **Free Core:** estimated spread income line on the engine sheet. **Pro Edition:** full internal breakdown of spread income, retained fees, and target-profit check. | Internal profitability visibility kept completely off the client quote. |
+| **How do originators quote without seeing our buy rates?** | **Free Core:** documented manual hiding steps. **Pro Edition:** separate pre-built Originator Version powered by a static rate card. | Consistent front-end quotes without exposing internal pricing grids or spreads. |
+| **What do I send the borrower?** | Populates a clean one-page indicative term sheet (`05_Quote_Summary`). | Print-ready / PDF-ready client quote. |
 
 ---
 
 ## Quick Start Workflow
 
-No formula writing and no macros are needed to run either edition.
+No formula writing and no macros are required to run either Excel edition:
 
-1. **Try the logic first (optional).** Open the [Browser Trial Experience](https://hyvoid.github.io/RTL_Loan_Sizer_Pricer/) to see a representative sizing check. The complete workflow below runs in the Excel workbooks.
-2. **Set your lending rules once.** Free Core: edit the caps, exception buffer, spread floor, servicing fee and buy-rate grid on `03_Pricing_&_Assumptions`. Pro: edit the parameter tables on `02_Assumptions_Rules` (unprotect the sheet first).
-3. **Enter the deal and the borrower.** Free Core: `02_Inputs` (loan type, values, rehab budget, ARV, requested amount, note rate, FICO, experience tier, liquid assets, term, short interest days). Pro: `01_Loan_Input` (required fields adapt to the loan type; a banner lists what is missing or invalid).
-4. **Review the verdict.** Free Core: the leverage flags, spread status and liquidity shortfall on `04_Calc_Engine`. Pro: the rule-by-rule checklist and trigger reasons on `04_Eligibility_Pricing`.
-5. **Check internal margin and profit.** Free Core: the profit line at the bottom of `04_Calc_Engine`. Pro: `06_Internal_Profit_Summary`, including the approval block.
-6. **Send the quote.** Export the one-page `05_Quote_Summary` to PDF (File → Export).
-7. **Distribute safely *(Pro only as a ready-made workflow)*.** Send originators the Originator Version; refresh its rate card from the Internal Master using the SOP on `99_Setup_Operations`.
+1. **Set your lending rules once:** In **Free Core**, edit caps, exception buffer, spread floor, servicing fee, and the buy-rate grid on `03_Pricing_&_Assumptions`. In **Pro Edition**, unprotect `02_Assumptions_Rules` and configure your parameter tables.
+2. **Enter the deal and borrower profile:** In **Free Core**, populate `02_Inputs` (loan type, property values, rehab budget, ARV, requested loan, note rate, FICO, experience tier, liquid assets, term, and short-interest days). In **Pro Edition**, populate `01_Loan_Input`—required fields adapt dynamically to loan type and purpose, and a completeness banner flags any missing or invalid entry.
+3. **Review leverage, eligibility, and settlement:** In **Free Core**, inspect leverage flags, spread status, net funding, cash-to-close, and liquidity shortfall on `04_Calc_Engine`. In **Pro Edition**, review the six-rule checklist, maximum eligible loan, and written trigger reasons on `04_Eligibility_Pricing`.
+4. **Check internal margin and approval:** In **Free Core**, review the estimated lender profit line at the bottom of `04_Calc_Engine`. In **Pro Edition**, review `06_Internal_Profit_Summary` (pricing build-up, fee income, exception table, and approval block).
+5. **Export the client quote:** Export the one-page `05_Quote_Summary` to PDF (`File -> Export`) without exposing buy rates, spreads, or lender profit.
+6. **Distribute to originators *(Pro Edition ready-made workflow)*:** Refresh the front-end rate card from the Internal Master using the SOP on `99_Setup_Operations` and send originators the separate **Originator Version**. *(Free Core users who want to hide pricing sheets can follow the manual workbook-hardening notes in `01_ReadMe`.)*
+
+> **Browser Trial vs. Excel Workbook Scope:** You can try a simplified walkthrough of deal sizing with preset rules and a quick settlement preview in the [Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/). Custom lending rules, editable buy-rate grids, saved deal files, PDF-ready term sheets, the six-rule Pro eligibility checklist, and Originator Version distribution all run in the Excel workbooks.
 
 ---
 
@@ -100,110 +94,131 @@ No formula writing and no macros are needed to run either edition.
 
 ### The Industry Logic Behind RTL Loan Sizing (and 4 Costly Blind Spots)
 
-> In transitional lending, the strictest test sets the loan size, and what the borrower actually brings to closing is what is left after the lender's deductions.
+> In transitional lending, the strictest test sets the loan size, and what the borrower actually brings to closing is what remains after the lender's deductions.
 
-The four blind spots below use the Free Core sample parameters (Fix-and-Flip caps: LTV 90%, LTC 85%, LTARV 70%; minimum spread 2.50%; servicing fee 0.25% a year). The numbers are illustrative examples, not market data.
+The four blind spots below use the Free Core illustrative seed parameters (Fix-and-Flip caps: LTV `90%`, LTC `85%`, LTARV `70%`; minimum spread `2.50%`; servicing fee `0.25%` annually). All figures are illustrative examples, not market quotes.
 
-**1. The Single-Ratio Trap**
-In practice, a flip is often checked against one ratio, usually LTV. Consider a purchase of $300,000, an as-is value of $320,000, a $100,000 rehab budget, an ARV of $400,000 and a $285,000 loan. LTV is **89.06%** (cap 90%) and LTC is **71.25%** (cap 85%), so the common check passes. LTARV is **71.25%** against a 70% cap. The failure is structural: a larger rehab budget raises the loan without raising the as-is value, so ratios tied to value stay calm while the ratio tied to the finished value moves. The consequence is a quote that has to be re-cut after the borrower has been told yes. The workbook tests every applicable ratio together, so this file shows **`EXCEPTION NEEDED`** (1.25 points over the LTARV cap, inside the 5-point exception buffer) before a quote goes out.
+#### 1. The Single-Ratio Trap
+- **What happens in practice:** A flip is checked against one ratio—usually LTV. On a purchase of $300,000, as-is value of $320,000, $100,000 rehab budget, $400,000 ARV, and $285,000 loan, LTV is **89.06%** (cap `90%`) and LTC is **71.25%** (cap `85%`), so a single-ratio check passes. However, LTARV is **71.25%** against a `70%` cap.
+- **Why the common approach fails:** A larger rehab budget raises the total loan without raising as-is value, so as-is ratios stay calm while the ratio tied to finished value breaches policy.
+- **The consequence:** A quote has to be re-cut after the borrower has already been told yes.
+- **How this workbook addresses it:** Tests every applicable ratio together, flagging this deal as **`EXCEPTION NEEDED`** (`1.25` points over the LTARV cap, inside the 5-point exception buffer) before a term sheet leaves the desk.
 
-**2. The Rate-vs-Spread Trap**
-A loan officer lowers the note rate to win a Bridge loan. With a FICO of 740 and an LTV of 72.5%, the grid buy rate is **9.25%**. Quoting **11.00%** leaves a **1.75%** spread against a **2.50%** floor, a **0.75-point** shortfall. The common approach fails because the rate on the term sheet and the cost of money live in different files. The consequence is a funded loan that earns less than policy allows. The workbook looks up the buy rate from the FICO and LTV tiers and shows **`Below Margin`** immediately; in the Free Core the overall verdict stays leverage-only, so the spread flag appears next to it. In the Pro Edition the margin test is one of the six verdict rules.
+#### 2. The Rate-vs-Spread Trap
+- **What happens in practice:** A loan officer lowers the note rate to win a Bridge loan. With a `740` FICO and `72.5%` LTV, the grid buy rate is **9.25%**. Quoting **11.00%** leaves a **1.75%** spread against a **2.50%** floor—a **0.75-point** shortfall.
+- **Why the common approach fails:** The quoted rate on the term sheet and the internal cost of money live in separate files.
+- **The consequence:** A funded loan earns less than policy allows.
+- **How this workbook addresses it:** Looks up the buy rate automatically by FICO and LTV tier and flags **`Below Margin`** immediately. In **Free Core**, the spread flag sits directly beside the leverage verdict; in **Pro Edition**, margin compliance is enforced as one of the six verdict rules.
 
-**3. The Cash-to-Close Trap**
-A borrower buys at $450,000, budgets $90,000 of rehab and receives a $450,000 loan, so the "gap" looks like **$90,000**. The loan is not funded in full: with a 13.25% note rate, 30 prepaid interest days and a 0.25% annual servicing fee over 12 months, prepaid short interest is **$4,968.75** and the servicing reserve is **$1,125.00**. Net funding is **$443,906.25** and true cash-to-close is **$96,093.75**. If the borrower holds $70,000 in liquid assets, the shortfall is **$26,093.75**, found on day one instead of days before closing. The Pro Edition goes further by including origination, underwriting, processing and third-party costs from a configurable fee schedule.
+#### 3. The Cash-to-Close Trap
+- **What happens in practice:** A borrower buys at $450,000, budgets $90,000 of rehab, and receives a $450,000 loan, making the cash "gap" look like **$90,000**. Yet with a `13.25%` note rate, `30` prepaid interest days, and a `0.25%` annual servicing fee over `12` months, prepaid short interest is **$4,968.75** and the servicing reserve is **$1,125.00**—reducing net funding to **$443,906.25** and lifting true cash-to-close to **$96,093.75**.
+- **Why the common approach fails:** Subtracting gross loan from total project cost ignores lender deductions netted at closing.
+- **The consequence:** A borrower holding $70,000 in liquid assets faces a **$26,093.75** shortfall discovered days before closing instead of day one.
+- **How this workbook addresses it:** Chains short interest, servicing reserve, net funding, cash-to-close, and liquidity automatically; **Pro Edition** extends this with origination, underwriting, processing, and third-party fees from a configurable fee schedule.
 
-**4. The Partial-Verdict Trap**
-A leverage pass is easy to mistake for a file pass. Take a Fix-and-Flip purchase of $300,000 (as-is $320,000, rehab $80,000, ARV $460,000, loan $285,000), a 726 FICO, a first-time borrower with **no completed projects** (entered as the "0-2 Projects" tier in Free Core) and **$60,000** of verified liquidity. The Free Core verdict is **`PASS`** because all leverage tests pass; the liquidity shortfall of **$36,761.46** is visible in the settlement section but does not change the verdict. The Pro Edition evaluates the same file as **`FAIL`**, listing *R04 experience 0 projects versus a minimum of 1* and *R05 liquidity deficit $70,136 (verified $60,000 versus required $130,136)*. Pro also prices the lack of experience into the note rate, whereas the Free Core treats the experience tier as informational.
+#### 4. The Partial-Verdict Trap
+- **What happens in practice:** Take a Fix-and-Flip purchase of $300,000 (as-is $320,000, rehab $80,000, ARV $460,000, loan $285,000), `726` FICO, a first-time borrower with **0 completed projects** (entered as `"0-2 Projects"` in Free Core), and **$60,000** in verified liquid assets.
+- **Why the common approach fails:** Treating a leverage pass as full deal eligibility misses borrower-level experience and liquidity constraints.
+- **The consequence:** **Free Core** returns **`PASS`** on leverage (displaying the **$36,761.46** liquidity shortfall in the settlement block without overriding the verdict), creating risk if non-leverage checks are overlooked.
+- **How this workbook addresses it:** **Pro Edition** evaluates all six policy gates together and grades the exact same deal as **`FAIL`**, explicitly listing *R04 experience 0 projects vs. minimum 1* and *R05 liquidity deficit $70,136 (verified $60,000 vs. required $130,136)*—while pricing the lack of experience directly into the note rate.
 
 ### Why Understanding RTL Sizing Is Easy — But Applying It Yourself Breaks Down
 
-Checking one ratio is easy. Keeping every moving part consistent for every quote is not, because the factors interact:
+Checking one ratio by hand takes seconds. Keeping every moving piece synchronized across every quote breaks down in ad-hoc spreadsheets because seven factors constantly interact:
 
 | Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 |---|---|---|
-| Caps and applicability differ by loan type | Bridge has no rehab or ARV, so ratios divide by zero or get tested against caps that do not apply | Caps are looked up by loan type; non-applicable tests return `N/A` and Rehab/ARV grey out for Bridge (Free). Pro drives applicability from flags per product and from purchase vs. refinance |
-| Four ratios use different numerators and denominators | One formula is pasted into the wrong ratio, or the wrong cost basis is used | Each ratio is its own labelled formula row, shown on the quote next to its cap (Free) or checked rule by rule (Pro) |
-| Exception boundaries | A deal exactly at the cap flips between pass and exception because of rounding | Comparisons are rounded before testing; exactly at the cap is `Pass`, up to the buffer above the cap is `Exception`, beyond is `Fail` |
-| Buy rate depends on two tiers | Lookups pick the wrong tier at a boundary, or silently return zero for a combination you do not offer | Tier lookups take the largest tier at or below the value; a blank grid cell returns `Check Risk Rules` and the spread test shows `N/A` |
-| Spread depends on rate, grid and floor | The floor is hard-coded in several places and drifts | One floor parameter; `Valid` / `Below Margin` and the deficit are formulas (Free). Pro adds an absolute floor and an exception path |
-| Settlement items feed each other | Short interest uses the wrong rate or days, so net funding, cash-to-close and the liquidity gap are all off | Short interest, servicing reserve, net funding, cash-to-close and liquidity are chained formulas. Pro adds a cross-check that flags inconsistent fee settings |
-| Quotes must reach originators without the pricing | The internal workbook gets forwarded, with its buy-rate grid | Free: documented manual hiding and protection steps. Pro: a separate Originator Version generated without the grid, spreads or profit |
+| **Caps and applicability vary by loan type** | Bridge loans have no rehab or ARV, causing `#DIV/0!` errors or testing ratios against inapplicable caps. | Caps are looked up by loan type; non-applicable tests return `N/A` and Rehab/ARV grey out for Bridge (**Free Core**). **Pro** drives applicability from product flags and purchase vs. refinance rules. |
+| **Four ratios use distinct numerators and denominators** | Formulas get pasted into the wrong row or point to the wrong cost basis (as-is vs. purchase vs. total cost). | Each ratio lives in its own labelled formula row alongside its cap (**Free Core**) or structured rule engine (**Pro**). |
+| **Exact exception boundaries** | A deal sitting right on a cap flips between pass and exception due to floating-point rounding. | Ratios are rounded before comparison: at or below cap is `Pass`, within the exception buffer is `Exception`, beyond is `Fail`. |
+| **Two-dimensional buy-rate lookups** | Boundary tiers pick the wrong cell or silently return zero for an unoffered FICO/LTV combination. | Tier lookups match the highest tier at or below the value; blank grid cells return `Check Risk Rules` (**Free Core**) or `No Price` / failed R06 (**Pro**). |
+| **Spread depends on rate, grid, and floor** | Minimum spreads get hard-coded in multiple tabs and drift out of sync after policy updates. | One centralized floor parameter drives `Valid` / `Below Margin` (**Free Core**), plus an absolute floor and exception path (**Pro**). |
+| **Settlement figures chain into liquidity** | Wrong short-interest days or rate silently throws off net funding, cash-to-close, and the liquidity shortfall. | Short interest, servicing reserve, net funding, cash-to-close, and liquidity are chained formulas; **Pro** adds an internal cross-check for fee settings. |
+| **Originators need quotes without seeing buy rates** | Internal master workbooks get forwarded with the buy-rate grid intact. | **Free Core** documents manual sheet-hiding steps; **Pro Edition** ships a separate **Originator Version** with no buy-rate grid, spreads, or profit. |
 
 ### Everyday DIY Spreadsheets vs. This Workbook
 
 | Real-World Challenge | Common DIY / Manual Approach | How This Product Handles It |
 |---|---|---|
-| Checking several leverage caps on every deal | A calculator or a single-ratio check, repeated by hand | All applicable ratios are calculated together and compared to the caps you maintain in one place |
-| Keeping program rules current | Caps typed into formulas or remembered | Rules live in parameter cells (Free) or tables (Pro); you decide the values and the exception buffer |
-| Reviewing margin before the quote leaves | Compare the quoted rate to a separate rate sheet | Buy-rate lookup and spread flag sit beside the leverage result |
-| Explaining a borderline file | Free-text notes after the fact | Per-metric statuses (Free); trigger reasons naming each rule (Pro) |
-| Telling the borrower what closing really costs | Purchase + rehab − loan | Prepaid interest, servicing and (Pro) the full fee schedule are deducted before cash-to-close |
-| Handing quotes to originators | Email the same workbook | Pro Edition: a separate Originator workbook; Free Core: manual steps you carry out yourself |
+| **Checking multiple leverage caps per deal** | Running a calculator or single-ratio check manually on each quote. | Calculates all applicable ratios simultaneously and compares each against centralized program caps. |
+| **Keeping program guidelines current** | Caps typed inside formulas or checked from memory. | Rules live in dedicated parameter cells (**Free Core**) or structured tables (**Pro**); you retain full control of every cap and buffer. |
+| **Verifying margin before quoting** | Comparing a quoted rate manually against a separate rate sheet. | Places buy-rate lookup and spread compliance directly beside the leverage verdict. |
+| **Documenting borderline files** | Writing ad-hoc email notes after a deal is questioned. | Produces per-metric flags (**Free Core**) or written rule-by-rule trigger reasons (**Pro**). |
+| **Showing true closing cash required** | Estimating $\text{Purchase} + \text{Rehab} - \text{Loan}$. | Nets prepaid short interest, servicing reserve, and (**Pro**) the full fee schedule before calculating cash-to-close. |
+| **Distributing quotes to originators** | Emailing the same internal pricing workbook. | **Pro Edition** provides a separate Originator workbook; **Free Core** provides documented manual hardening steps. |
 
-The workbook does not replace credit judgment. Your caps, grids and policies remain yours to set, and every exception still needs a human decision.
+*Note: Neither edition replaces credit judgment. Your leverage caps, pricing grids, and underwriting guidelines remain yours to set, and every exception still requires human approval.*
 
 ---
 
 ## Who Uses It and Where It Applies
 
-**Who uses it**
+### Who Uses It
 
-- **Hard money and private money lenders, boutique debt funds:** apply uniform leverage rules and protect minimum spread on every quote.
-- **Mortgage brokers and loan originators:** turn property numbers and a rehab budget into a consistent indicative quote. The Pro Originator Version is built for this role.
-- **Loan processors and coordinators:** audit prepaid interest, fees, net funding and borrower liquidity before ordering closing documents.
-- **Credit analysts and underwriters:** screen multi-ratio caps and surface exception files early. The six-rule verdict and trigger reasons are Pro features.
-- **House flippers and small developers:** estimate how much a lender will fund and the real cash needed at closing before signing a purchase contract.
+- **Hard money and private money lenders, boutique debt funds:** Enforce uniform leverage caps and protect minimum spread across every quote.
+- **Mortgage brokers and loan originators:** Turn property values and rehab budgets into consistent indicative term sheets. *(The Pro **Originator Version** is engineered specifically for this role.)*
+- **Loan processors and closing coordinators:** Verify prepaid short interest, closing fees, net funding, and borrower liquidity before ordering closing docs.
+- **Credit analysts and underwriters:** Screen multi-ratio caps and surface exception files early. *(The six-rule eligibility checklist and trigger reasons are **Pro Edition** features.)*
+- **House flippers and small residential developers:** Estimate lender proceeds and true cash-to-close before signing a purchase contract.
 
-**Supported scenarios:** Bridge, Fix-and-Flip, Light Rehab, Heavy Rehab and ground-up Construction loans, for purchases and (Pro) rate/term or cash-out refinances.
+### Supported Scenarios
 
-> **Honest Scope Note:** This workbook is for front-end loan sizing, eligibility screening, margin checking and indicative quotes. It does not replace loan servicing, construction draw accounting or compliance software. The Free Core does not apply refinance payoff logic, fee schedules beyond the servicing reserve, or origination points. Adapting either edition to other products is possible but untested.
+- **Loan Programs:** Bridge, Fix-and-Flip, Light Rehab, Heavy Rehab, and Ground-Up Construction loans.
+- **Transaction Purposes:** Purchases (both editions) and rate/term or cash-out refinances (**Pro Edition**).
+
+### Scope Boundaries & Limitations
+
+- **Front-End Decision Scope:** Built specifically for loan sizing, eligibility screening, margin checks, and indicative quotes. It does **not** replace loan servicing platforms, construction draw accounting, or regulatory compliance software.
+- **Free Core Specific Scope:** Does not include refinance payoff logic, fee schedules beyond the servicing reserve, origination points, or non-leverage verdict rules.
+- **Untested Adaptations:** Adapting either workbook to non-RTL loan structures (such as commercial permanent debt or multifamily agency loans) is possible but untested.
 
 ---
 
+## Technical Details
+
 <details>
-<summary><strong>Technical Details</strong> — sheets by edition, data flow, formulas, validation, compatibility and known limits</summary>
+<summary>Expand for workbook architecture by edition, formulas, Pro eligibility rules, validation matrix, compatibility, and known limits</summary>
 
 ### Workbook Architecture by Edition
 
-Both editions separate inputs, program rules, calculations and the client-facing quote.
+Both editions enforce a clean one-way data flow separating inputs, rules, calculations, and client-facing output:
 
 ```text
-Inputs  ->  Rules and pricing parameters  ->  Calculations / eligibility  ->  Quote
+Inputs  ->  Rules & Pricing Parameters  ->  Calculations / Eligibility  ->  Client Quote
 ```
 
-| Free Core (5 sheets) | Role |
+| Free Core (5 Sheets) | Role |
 |---|---|
-| `01_ReadMe` | Guide, optional hardening steps, version history |
-| `02_Inputs` | Loan type, property values, rehab, ARV, requested amount, note rate, borrower profile, term, short interest days |
-| `03_Pricing_&_Assumptions` | Caps by loan type, exception buffer, minimum spread, servicing fee, FICO × LTV buy-rate grid |
-| `04_Calc_Engine` | Leverage metrics and flags, buy rate and spread, settlement, lender profit estimate |
-| `05_Quote_Summary` | One-page indicative term sheet (print area A1:E32) |
+| `01_ReadMe` | Guide, optional manual hardening steps, version history |
+| `02_Inputs` | Loan type, property values, rehab, ARV, requested amount, note rate, borrower profile, term, short-interest days |
+| `03_Pricing_&_Assumptions` | Caps by loan type, exception buffer, minimum spread, servicing fee, FICO-by-LTV buy-rate grid |
+| `04_Calc_Engine` | Leverage metrics and flags, buy rate and spread, settlement, estimated lender profit |
+| `05_Quote_Summary` | One-page indicative term sheet (print area `A1:E32`) |
 
-| Pro Edition: Internal Master (8 sheets) | Role |
+| Pro Edition: Internal Master (8 Sheets) | Role |
 |---|---|
 | `01_Loan_Input` | Deal input form, validation, completeness banner |
 | `02_Assumptions_Rules` | 14 parameter tables (product rules, spread policy, fees, interest rules, liquidity rules, tiers, adjustments, property types, states, global parameters, pricing grid) |
 | `03_Loan_Calculation_Engine` | Rule pulls, sizing and leverage, fees and short interest, net funding and cash-to-close, liquidity, profitability |
-| `04_Eligibility_Pricing` | Six-rule checklist, overall status and reasons, tiering and rate build-up |
+| `04_Eligibility_Pricing` | Six-rule checklist, overall status and written trigger reasons, tiering, and rate build-up |
 | `05_Quote_Summary` | One-page client quote (US Letter portrait) |
 | `06_Internal_Profit_Summary` | Internal pricing breakdown, profit, exception table, approval block |
-| `07_Front_End_Rate_Card` | Export area that builds the rate card for the Originator Version |
+| `07_Front_End_Rate_Card` | Export area that builds the static rate card for the Originator Version |
 | `99_Setup_Operations` | Workflow, rate-update SOP, manual actions, data dictionary, QA matrix, version log |
 
-| Pro Edition: Originator Version (6 sheets) | Role |
+| Pro Edition: Originator Version (6 Sheets) | Role |
 |---|---|
-| `01` to `05` | Same input, rules, calculation, eligibility and quote sheets, with a static rate card and published rate adjustments instead of the buy-rate grid, spread policy and profit sheets |
+| `01` to `05` | Same input, rules, calculation, eligibility, and quote sheets, using a static rate card and published rate adjustments instead of the buy-rate grid, spread policy, and profit sheets |
 | `99_Setup_Operations` | Workflow, manual actions, data dictionary, QA matrix, version log |
 
-The **Sample Scenario Pack** (Pro) is a separate workbook: paste-ready deals for the Internal Master (32) and the Originator Version (31), with expected results and a coverage matrix of 39 dashboard alerts and formula paths.
+The **Sample Scenario Pack** (Pro Edition) is a separate workbook containing paste-ready deals for the Internal Master (`32` scenarios) and Originator Version (`31` scenarios), expected benchmark outputs, and a coverage matrix spanning `39` dashboard alerts and formula paths.
 
 ### Free Core: Ratio Definitions and Core Formulas
 
 ```excel
 LTV    = Loan Amount / As-Is Value
 LTC    = Loan Amount / (Purchase Price + Rehab Budget)
-LTP    = Loan Amount / Purchase Price          (shown, no cap)
+LTP    = Loan Amount / Purchase Price          // shown for reference, no cap
 LTARV  = Loan Amount / ARV
 
 Flag   = IF(ratio <= Cap, "Pass", IF(ratio <= Cap + ExceptionBuffer, "Exception", "Fail"))   // ratios rounded to 6 decimals
@@ -213,48 +228,51 @@ BuyRate = INDEX(Grid, MATCH(FICO, FICOtiers, 1), MATCH(MAX(LTV, FirstLTVtier), L
 Spread  = NoteRate - BuyRate
 SpreadStatus = IF(Spread < MinSpread, "Below Margin", "Valid")
 
-ServicingFee  = Loan x (AnnualServicingFee / 12) x TermMonths
-ShortInterest = Loan x (NoteRate / 360) x ShortInterestDays
+ServicingFee  = Loan * (AnnualServicingFee / 12) * TermMonths
+ShortInterest = Loan * (NoteRate / 360) * ShortInterestDays
 NetFunding    = Loan - ShortInterest - ServicingFee
 CashToClose   = MAX(0, PurchasePrice + RehabBudget - NetFunding)
 LiquidityShortfall = MAX(0, CashToClose - VerifiedLiquidAssets)
-LenderProfit  = Loan x Spread x (TermMonths / 12)          // internal estimate, not on the quote
+LenderProfit  = Loan * Spread * (TermMonths / 12)          // internal estimate, not on the quote
 ```
 
-### Pro Edition: Definitions and Rules
+### Pro Edition: Definitions and Eligibility Rules
 
-- **Initial Advance** = Total Loan − rehab holdback (rehab budget × maximum financed share). **LTP** and **LTV** are tested on the Initial Advance; **LTC** and **LTARV** on the Total Loan. This is why the same deal shows a lower LTV in Pro than in Free Core.
-- **Maximum eligible loan** = the minimum of the caps from every applicable test and the policy maximum loan amount; the smallest cap is reported as the binding constraint.
-- **R01 Loan amount:** inside the range is Pass; above the maximum but inside the tolerance is Exception; below the minimum or beyond the tolerance is Fail.
-- **R02 Leverage (LTP, LTV, LTC, LTARV):** at or under the cap is Pass; up to the buffer above is Exception; otherwise Fail. Non-applicable tests show `N/A`.
-- **R03 FICO / R04 Experience:** at or above the minimum is Pass; within the buffer below is Exception; otherwise Fail.
-- **R05 Liquidity:** required = cash-to-close + monthly interest × reserve months + rehab budget × contingency. A deficit inside the configured share of the requirement is Exception; larger is Fail.
-- **R06 Margin (Internal Master):** actual spread at or above the floor is Pass; above the absolute floor with management exceptions allowed is Exception; otherwise Fail (also Fail when no price exists). **R06 (Originator Version):** a rate must exist and the Originator add-on must stay inside the allowed range.
-- **Status arbitration:** `FAIL` > `EXCEPTION NEEDED` > `INPUT INCOMPLETE` > `PASS`. Rules that depend on whole-deal data show `Error` while required inputs are missing or invalid.
-- **Short interest:** closing date to month-end (or to the next payment day), optionally including the closing day; day count Actual/360 or 30/360; interest base follows the holdback interest rule (drawn balance or full loan).
-- **Greenwich margin:** a parameter interface only. Its business definition is not part of the shipped logic, and the default treatment is `Memo Only` (not included in profit).
+- **Initial Advance & Ratio Bases:**
+  $$\text{Initial Advance} = \text{Total Loan} - (\text{Rehab Budget} \times \text{Max Financed Share})$$
+  **LTP** and **LTV** are tested on the Initial Advance, while **LTC** and **LTARV** are tested on the Total Loan. This is why the same deal shows a lower LTV in Pro than in Free Core.
+- **Maximum Eligible Loan:** Minimum of the caps from every applicable leverage test and the policy maximum loan amount; the smallest cap is reported as the binding constraint.
+- **R01 Loan Amount:** Inside the range is `Pass`; above maximum within tolerance is `Exception`; below minimum or beyond tolerance is `Fail`.
+- **R02 Leverage (LTP, LTV, LTC, LTARV):** At or under cap is `Pass`; within buffer above cap is `Exception`; otherwise `Fail`. Non-applicable tests return `N/A`.
+- **R03 FICO / R04 Experience:** At or above minimum is `Pass`; within buffer below minimum is `Exception`; otherwise `Fail`.
+- **R05 Liquidity:**
+  $$\text{Required Liquidity} = \text{Cash-to-Close} + (\text{Monthly Interest} \times \text{Reserve Months}) + (\text{Rehab Budget} \times \text{Contingency})$$
+  A deficit inside the configured share of the requirement is `Exception`; larger is `Fail`.
+- **R06 Margin (Internal Master):** Actual spread at or above floor is `Pass`; above absolute floor with management exceptions allowed is `Exception`; otherwise `Fail` (also `Fail` when no price exists). **R06 (Originator Version):** A published rate must exist and the Originator add-on must stay within the allowed range.
+- **Status Arbitration:** `FAIL` > `EXCEPTION NEEDED` > `INPUT INCOMPLETE` > `PASS`. Rules dependent on whole-deal data return `Error` while required inputs are missing or invalid.
+- **Short Interest:** Closing date to month-end (or next payment day), optionally including closing day; `Actual/360` or `30/360` day count; interest base follows the holdback interest rule (drawn balance or full loan).
+- **Greenwich Margin:** Parameter interface only. Its business definition is not part of the shipped logic, and the default treatment is `Memo Only` (excluded from profit).
 
 ### Built-In Input Validation by Edition
 
 | Field | Free Core | Pro Edition |
 |---|---|---|
-| Loan type | Dropdown | Dropdown from the rules table; invalid text flagged `INVALID` |
-| FICO | Whole number 300 to 850 | Whole number 300 to 850 |
-| Term | Dropdown 12 / 18 / 24 months | Whole months 6 to 36 |
-| Short interest | Days entered, 0 to 30 | Calculated from the closing date and the interest rules |
-| Required fields | Not enforced; a blank form shows `Incomplete Inputs` | Required / optional / not applicable by loan type, purpose and sizing mode; banner lists missing or invalid fields |
-| Rehab / ARV for Bridge | Grey out automatically | Grey out through product flags |
-| Unoffered price combination | `Check Risk Rules` | `No Price`, reported as a failed R06 |
-| Experience | Dropdown tier (informational) | Whole number of projects; drives R04 and a rate adjustment |
+| Loan type | Dropdown | Dropdown from rules table; invalid text flagged `INVALID` |
+| FICO | Whole number `300` to `850` | Whole number `300` to `850` |
+| Term | Dropdown `12` / `18` / `24` months | Whole months `6` to `36` |
+| Short interest | Days entered, `0` to `30` | Calculated from closing date and interest rules |
+| Required fields | Not enforced; blank form shows `Incomplete Inputs` | Required / optional / N/A by loan type, purpose, and sizing mode; banner lists missing or invalid fields |
+| Rehab / ARV for Bridge | Grey out automatically | Grey out via product flags |
+| Unoffered price combination | `Check Risk Rules` | `No Price`, reported as failed R06 |
+| Experience | Dropdown tier (informational) | Whole number of completed projects; drives R04 and rate adjustment |
 
-### Compatibility, Protection and Known Limits
+### Compatibility, Protection, Browser Trial Scope & Known Limits
 
-- **No macros** in either edition. Free Core describes optional manual steps (hiding sheets via the VBA editor properties, protecting the workbook structure) that you carry out yourself.
-- **Free Core** uses classic functions only (`IF`, `IFERROR`, `INDEX`, `MATCH`, `MAX`, `ROUND`, `N`, `TRIM`, `TODAY`). Sheets are not protected; input cells are shaded.
-- **Pro Edition** requires Excel 2021 or Microsoft 365 (`XLOOKUP`, `IFS`, `TEXTJOIN`). Sheets ship protected with default passwords that you should change; workbook-structure protection is a manual step listed on `99_Setup_Operations`.
-- **Open the workbooks in desktop Excel.** They recalculate on opening; file previews that do not calculate may show blanks or zeros.
-- **Parameters are illustrative** in both editions. Pro's default parameters are not client-confirmed pricing.
-- **Browser Trial:** demonstrates a representative sizing check with preset rules and a quick settlement preview. It does not include custom grids, saved deals, the printable quote, the Pro verdict rules or the Originator separation.
+- **Zero VBA Macros:** Neither Excel edition uses VBA macros. Free Core documents optional manual hardening steps (hiding sheets via VBA properties, protecting workbook structure) that users perform themselves.
+- **Excel Requirements:** **Free Core** uses classic functions only (`IF`, `IFERROR`, `INDEX`, `MATCH`, `MAX`, `ROUND`, `N`, `TRIM`, `TODAY`) with unprotected sheets and shaded input cells. **Pro Edition** requires **Excel 2021 or Microsoft 365** (`XLOOKUP`, `IFS`, `TEXTJOIN`); sheets ship protected with default passwords that you should change, and workbook-structure protection is a manual step documented on `99_Setup_Operations`.
+- **Desktop Recalculation:** Open the workbooks in desktop Excel so formulas recalculate on open; static file previews that do not execute formulas may display blanks or zeros.
+- **Seed Parameters:** Shipped parameters in both editions are illustrative; Pro's defaults are not client-confirmed pricing.
+- **Browser Trial Implementation Scope:** The GitHub Pages trial (`https://hyvoid.github.io/loan-sizer-excel/`) demonstrates a representative sizing check using preset rules and a quick settlement preview. It intentionally omits editable buy-rate grids, saved deals, the printable term sheet, Pro's six-rule eligibility verdict, and the Originator Version separation.
 
 </details>
 
@@ -262,16 +280,16 @@ LenderProfit  = Loan x Spread x (TermMonths / 12)          // internal estimate,
 
 ## Questions, Feedback & Ongoing Product Updates
 
-This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
+This product is maintained and improved through practical use and user feedback. If you use the browser trial or either Excel edition, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-- **Questions & workflow fit:** [Ask about loan programs, leverage caps, pricing grids or cash-to-close](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas & improvements:** [Suggest new loan programs, closing-cost rules or quote outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer/issues/new?template=bug-report.yml) with your Excel version, edition, affected worksheet and synthetic steps to reproduce
+- **Questions & workflow fit:** [Ask about loan programs, leverage caps, pricing grids, or cash-to-close](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest new loan programs, closing-cost rules, or quote outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/loan-sizer-excel/issues/new?template=bug-report.yml) *(include your Excel version, edition, affected worksheet, and synthetic steps to reproduce)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-_Privacy reminder: Share anonymized or sample data only. Never post real borrower names, property addresses, SSNs or tax IDs, credit reports, bank statements, internal buy rates, pricing grids or live loan files in public Issues or Discussions._
+_Privacy reminder: Share anonymized or sample data only. Never post real borrower names, property addresses, SSNs or tax IDs, credit reports, bank statements, internal buy rates, pricing grids, or live loan files in public Issues or Discussions._
 
-This workbook is an analytical decision-support tool. It is not legal advice, lending advice, an underwriting approval, accounting guidance, a regulatory compliance certification or an investment recommendation. Verify all assumptions, fee schedules and lending guidelines before relying on any output.
+*Disclaimer: This workbook is an analytical decision-support tool. It is not legal advice, lending advice, an underwriting approval, accounting guidance, a regulatory compliance certification, or an investment recommendation. Verify all assumptions, fee schedules, and lending guidelines before relying on any output.*
 
 ---
 
@@ -286,15 +304,15 @@ Theseus Workshop turns established business and operational logic into practical
 
 ### Companion Tools
 
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Free / $0+)* — Check whether a residential subdivision or townhouse build clears its land and build economics before you approach a lender for this loan.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate fix-and-flips, BRRRR, rentals and ground-up builds to decide whether a deal is worth financing.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test 5+ unit acquisitions against LTV, DSCR and debt-yield loan caps.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Check whether a residential subdivision or townhouse build clears its land and build economics before approaching a lender for transitional financing.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate fix-and-flips, BRRRR, rentals, and ground-up builds to decide whether a deal is worth financing.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test 5+ unit acquisitions against LTV, DSCR, and debt-yield loan caps.
 
 ---
 
 ## License
 
-The repository contents (this README, the documentation and images, the browser trial source, and the **Free Core workbook** in `free/`) are released under the **Apache License 2.0**. See the repository [`LICENSE`](LICENSE) file for the complete terms.
+The repository contents (this README, documentation and images, browser trial source, and the **Free Core workbook** in `free/`) are released under the **Apache License 2.0**. See the repository [`LICENSE`](LICENSE) file for the complete terms.
 
 The **Pro Edition workbooks** are not part of this repository. They are distributed separately through the Theseus Workshop product page under that page's purchase terms and are not covered by the Apache License 2.0.
 
