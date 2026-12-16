@@ -50,7 +50,7 @@ Both Excel editions follow the same core workflow: **deal inputs -> program rule
 
 | Excel Edition | Deliverables Included | Where to Get It | Commercial Terms |
 |---|---|---|---|
-| **Free Core Edition** | `RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx` | [Download from this repository](free/RTL_Loan_Sizer_Pricer_Free_Core_v2.0.xlsx) *(use the download button on the file page)* | Free (Apache License 2.0) |
+| **Free Core Edition** | `loan-sizer-excel_Free_Core_v2.0.xlsx` | [Download from this repository](free/loan-sizer-excel_Free_Core_v2.0.xlsx) *(use the download button on the file page)* | Free (Apache License 2.0) |
 | **Pro Edition** | Internal Master workbook, Originator Version workbook, Sample Scenario Pack | [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-transitional-loan) | One-time purchase, no subscription; **30-day money-back guarantee** |
 
 > **Want to preview the logic first?** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/) — Free interactive walkthrough of a representative sizing check. *(Delivery/preview channel only—not an Excel edition and not a replacement for the Excel workbooks.)*
@@ -305,7 +305,7 @@ Theseus Workshop turns established business and operational logic into practical
 ### Companion Tools
 
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Check whether a residential subdivision or townhouse build clears its land and build economics before approaching a lender for transitional financing.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate fix-and-flips, BRRRR, rentals, and ground-up builds to decide whether a deal is worth financing.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Evaluate fix-and-flips, BRRRR, rentals, and ground-up builds to decide whether a deal is worth financing.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test 5+ unit acquisitions against LTV, DSCR, and debt-yield loan caps.
 
 ---
